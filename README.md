@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi all, I'm CarolynBHoward478 🌌
 
-<!--
-**CarolynBHoward478/CarolynBHoward478** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Thinking in code. Data analyst.
 
-Here are some ideas to get you started:
+I'm a data analyst. Always tinkering. Writing from Nice, France.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+
+- debugging
+- CSS
+
+## Random fact
+
+- ⚡ I once fixed a bug by deleting code.
+
+## Away from the keyboard
+
+- Into trail running
+- A firm believer in good documentation
+
+## About me
+
+- ⚡ Never far from gaming
+- 🌱 Learning Dutch and Japanese
+- 🎯 Interested in debugging and CSS
+- 💬 Ask me about type systems
+
+_Feel free to reach out if something here resonates._
